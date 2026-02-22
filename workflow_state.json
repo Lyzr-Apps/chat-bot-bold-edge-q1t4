@@ -1,0 +1,27 @@
+{
+  "agents": {
+    "chat_agent": {
+      "agent_id": "699b2349458d38ce831d297b",
+      "name": "Chat Agent",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.7,
+      "top_p": 0.95,
+      "has_memory": true,
+      "voice_config": null,
+      "image_output_config": null,
+      "file_output": false
+    }
+  },
+  "rag_ids": {},
+  "schedules": {},
+  "response_schemas": {
+    "chat_agent": {
+      "schema_file": "response_schemas/chat_agent_response.json",
+      "accessor": "result",
+      "fields": {
+        "response": "string"
+      }
+    }
+  }
+}
